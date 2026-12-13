@@ -11,4 +11,3 @@ The CNN notebook loads MNIST through `tensorflow.keras.datasets.mnist`. Keras do
 ## Protein sequence classification
 
 The notebook reads train, validation and test shards from the public [`m2-bioinfo` GitLab repository](https://gitlab.com/jeromefarinas/m2-bioinfo), under `RNN/random_split/random_split`. `scripts/download_data.sh` retrieves only that data directory at commit `588b015491d2b1e0f8a53508b41339d96042e5a3`; it does not copy course notebooks or handouts. Data are stored under the Git-ignored `data/raw/pfam/` directory.
-
