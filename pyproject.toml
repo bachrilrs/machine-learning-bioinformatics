@@ -1,0 +1,17 @@
+[project]
+name = "ml-bioinformatics-coursework"
+version = "0.1.0"
+description = "Selected academic machine-learning analyses for biological data"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "ipykernel>=6.29,<7",
+    "jupyter>=1.0,<2",
+    "matplotlib>=3.8,<4",
+    "numpy>=1.26,<2",
+    "pandas>=2.1,<3",
+    "prettytable>=3.9,<4",
+    "scikit-learn>=1.4,<2",
+    "seaborn>=0.13,<1",
+    "tensorflow>=2.15,<3",
+    "umap-learn>=0.5,<1",
+]
